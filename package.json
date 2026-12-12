@@ -1,0 +1,22 @@
+{
+  "name": "worksync-team-workload-optimization-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Team Workload Optimization Agent: normalized sprint signals, what-if reassignment simulation, RBAC/policy-gated rebalancing, CLI & web dashboard.",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "start": "tsx src/index.ts",
+    "serve": "tsx src/server.ts"
+  },
+  "dependencies": {
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.7",
+    "tsx": "^4.19.2",
+    "typescript": "~5.7.3",
+    "vitest": "^3.0.5"
+  }
+}
